@@ -1,0 +1,18 @@
+[project]
+name = "grand-hotel-cleaner"
+version = "1.0.0"
+description = "A Gauntlet-inspired retro hotel cleaning arcade game built with Python and Pygame."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+    { name = "[Your Name]" }
+]
+keywords = ["game", "arcade", "pygame", "gauntlet", "procedural", "retro"]
+dependencies = [
+    "pygame>=2.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/Wookiee/grand-hotel-cleaner"
+Issues = "https://github.com/Wookiee/grand-hotel-cleaner/issues"
